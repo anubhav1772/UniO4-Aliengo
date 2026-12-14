@@ -1,2 +1,8 @@
 unio4_real/dataset_0808.pt filter=lfs diff=lfs merge=lfs -text
 unio4_real/aliengo_offline_data.pt filter=lfs diff=lfs merge=lfs -text
+
+# Exclude bundled third-party LCM and SDK source trees from language detection
+**/lcm-1.5.0/** linguist-vendored
+unitree_legged_sdk/** linguist-vendored
+realsense_t265_tx2/lcm-1.5.0/** linguist-vendored
+
